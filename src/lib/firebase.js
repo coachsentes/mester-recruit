@@ -10,12 +10,12 @@ import {
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyDo4FBWK-mkQWvuTBXzuX54koIf8KtGxT4",
+  authDomain: "mester-roofing-recruiting.firebaseapp.com",
+  projectId: "mester-roofing-recruiting",
+  storageBucket: "mester-roofing-recruiting.firebasestorage.app",
+  messagingSenderId: "982915766148",
+  appId: "1:982915766148:web:d27b9a464adb63117bafd1",
 };
 
 export const DEMO_MODE = firebaseConfig.apiKey === "YOUR_API_KEY";
